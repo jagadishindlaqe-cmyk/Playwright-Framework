@@ -13,7 +13,7 @@ test('verify able to upload resume in naukri', async({page})=>{
 
     const filePath = 'C:\\Users\\Sowmya\\Desktop\\jagadish\\Playwright-Resume\\Jagadish_QA_Automation_14_12.pdf';
     // Upload the required resume
-await page.getByLabel('Upload resume1').setInputFiles(filePath);
+await page.getByLabel('Upload resume').setInputFiles(filePath);
 
 // Verify uploaded filename
 await expect(

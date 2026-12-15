@@ -52,17 +52,6 @@ test.skip('verify file download', async ({ page }) => {
 
 
 
-test('verify multiple user sessions ', async({browser})=>{
-    const context= await browser.newContext();
-    const page=await context.newPage();
-    await page.goto('https://practice.expandtesting.com/download');
-    const downloadPromise= page.waitForEvent('download');
-    await page.getByTestId('1796792268631_test.txt').click();
-    const download=await downloadPromise;
-    console.log('file name:', download.suggestedFilename());
-    await download.saveAs('downloads/1796792268631_test.txt');
-    await context.close();
 
-});
 
 

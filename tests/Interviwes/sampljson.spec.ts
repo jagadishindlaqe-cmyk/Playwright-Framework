@@ -4,7 +4,7 @@ import * as fs from 'fs';
 import path from 'path';
 
 test('verify the able to read the data from JSON', async({page})=>{
-    const filepath= path.join(__dirname, '../testdata/sample.json');
+    const filepath= path.join(__dirname, '../testdata/sause.json');
      const datafile=JSON.parse(fs.readFileSync(filepath,'utf-8'));
      const username= datafile.Username;
      const password= datafile.Password;
@@ -27,7 +27,7 @@ test('verify the able to read the data from JSON', async({page})=>{
 
 
 test('verify the able to read the data from JSON for Swag labs', async({page})=>{
-    const filepath= path.join(__dirname, '../testdata/sample.json');
+    const filepath= path.join(__dirname, '../testdata/sause.json');
      const datafile=JSON.parse(fs.readFileSync(filepath,'utf-8'));
      const username1= datafile.Username1;
      const password1= datafile.Password2;
