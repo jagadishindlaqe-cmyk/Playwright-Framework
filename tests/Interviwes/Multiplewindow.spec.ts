@@ -1,6 +1,6 @@
 import{test,expect} from '@playwright/test';
-import testdata from '../testdata/data.json';
-import testdata1 from '../testdata/data1.json';
+// import testdata from '../testdata/data.json';
+// import testdata1 from '../testdata/data1.json';
 
 
 test("verify multiple windows",async({page})=>{

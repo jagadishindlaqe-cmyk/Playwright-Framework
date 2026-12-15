@@ -26,34 +26,37 @@ test('Read data from Excel', async ({ page }) => {
 });
 
 
+// import { test, expect } from '@playwright/test';
+// import * as fs from 'fs';
+// import path from 'path';
 
-import { test, expect } from '@playwright/test';
-import * as fs from 'fs';
-import path from 'path';
+// test('Read data from JSON', async ({ page }) => {
 
-test('Read data from JSON', async ({ page }) => {
+//     // Read JSON file
+//     const filePath = path.join(__dirname, '../testdata/testdata.json');
 
-    // Read JSON file
-    const filePath = path.join(__dirname, '../testdata/testdata.json');
+//     const jsonData = JSON.parse(
+//         fs.readFileSync(filePath, 'utf-8')
+//     );
 
-    const jsonData = JSON.parse(
-        fs.readFileSync(filePath, 'utf-8')
-    );
+//     // Access JSON values
+//     const memberId = jsonData.memberId;
+//     const branchName = jsonData.branchName;
+//     const sectorNumber = jsonData.sectorNumber;
 
-    // Access JSON values
-    const memberId = jsonData.memberId;
-    const branchName = jsonData.branchName;
-    const sectorNumber = jsonData.sectorNumber;
+//     await page.goto('https://your-application-url.com');
 
-    await page.goto('https://your-application-url.com');
-
-    // Enter JSON data into UI
-    await page.locator('#memberId').fill(memberId);
-    await page.locator('#branchName').fill(branchName);
-    await page.locator('#sectorNumber').fill(sectorNumber);
-    await page.getByRole('button', { name: 'Submit' }).click();
+//     // Enter JSON data into UI
+//     await page.locator('#memberId').fill(memberId);
+//     await page.locator('#branchName').fill(branchName);
+//     await page.locator('#sectorNumber').fill(sectorNumber);
+//     await page.getByRole('button', { name: 'Submit' }).click();
 
     
 
 
-});
+// });
+
+
+
+
