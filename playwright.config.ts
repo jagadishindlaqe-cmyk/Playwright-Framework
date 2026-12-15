@@ -1,11 +1,14 @@
 import { defineConfig, devices } from '@playwright/test';
 
+import 'dotenv/config';
+
 /**
  * See https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
   testDir: './tests',
   testMatch: '**/*.spec.ts',
+  
 
   /* Run tests in parallel */
   fullyParallel: true,
@@ -43,19 +46,19 @@ export default defineConfig({
 
   /* Browser Configuration */
   projects: [
-    {
-      name: 'chromium',
-      use: {
-        ...devices['Desktop Chrome'],
-      },
-    },
-
     // {
-    //   name: 'firefox',
+    //   name: 'chromium',
     //   use: {
-    //     ...devices['Desktop Firefox'],
+    //     ...devices['Desktop Chrome'],
     //   },
     // },
+
+    {
+      name: 'firefox',
+      use: {
+        ...devices['Desktop Firefox'],
+      },
+    },
 
     // {
     //   name: 'webkit',

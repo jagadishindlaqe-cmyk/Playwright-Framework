@@ -1,9 +1,7 @@
 [
 {
-    "username": "UserName"
-},{
-"username1": "UserName1"
+    "username": "UserName",
+    "username1": "UserName1",
+    "passsword":"password"
 }
-
-
 ]

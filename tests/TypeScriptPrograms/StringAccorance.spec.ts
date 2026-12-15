@@ -1,5 +1,6 @@
 let str: string ="Automation 123Jagadish";
-let result= str.replace(/[0-9]/g, '').split(' ').map(word=>word.split('').reverse().join('')).join(' ');
+let result= str.replace(/[0-9]/g, '').split(' ').
+map(word=>word.split('').reverse().join('')).join(' ');
 console.log(result);
 
 // [0-9] → Finds numbers from 0 to 9.

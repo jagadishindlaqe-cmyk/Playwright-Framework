@@ -6,7 +6,7 @@ test('GET API - Fetch posts', async ({ request }) => {
   const response = await request.get(
     'https://jsonplaceholder.typicode.com/posts'
   );
-
+4
   // Validate status code
   expect(response.status()).toBe(200);
 

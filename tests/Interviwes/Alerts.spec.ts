@@ -1,6 +1,6 @@
 import{test,expect} from '@playwright/test';
 import { skip } from 'node:test';
-test.skip('verify all alerts',async({page})=>{
+test('verify all alerts',async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/")
     //enabling the alerts dilog
     page.on('dialog',async dialog=>{
@@ -12,7 +12,7 @@ test.skip('verify all alerts',async({page})=>{
 
     });
 
-   test.skip ('verify conformation alert with OK and Cancle ',async({page})=>{
+   test ('verify conformation alert with OK and Cancle ',async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/")
     //enabling the alerts dilog
     page.on('dialog',async dialog=>{

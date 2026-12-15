@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('verify file download', async ({ page }) => {
+test.skip('verify file download', async ({ page }) => {
 
     await page.goto('https://practice.expandtesting.com/download');
 
@@ -45,6 +45,23 @@ test('verify file download', async ({ page }) => {
     const download4= await downloadPromise4;
     console.log('File name:', download4.suggestedFilename());
     await download4.saveAs('downloads/downloadfinename.text')
+
+});
+
+
+
+
+
+test('verify multiple user sessions ', async({browser})=>{
+    const context= await browser.newContext();
+    const page=await context.newPage();
+    await page.goto('https://practice.expandtesting.com/download');
+    const downloadPromise= page.waitForEvent('download');
+    await page.getByTestId('1796792268631_test.txt').click();
+    const download=await downloadPromise;
+    console.log('file name:', download.suggestedFilename());
+    await download.saveAs('downloads/1796792268631_test.txt');
+    await context.close();
 
 });
 

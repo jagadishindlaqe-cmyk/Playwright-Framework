@@ -1,6 +1,4 @@
 import { test } from '@playwright/test';
-
-
 //Asseding order 
 let arr : String []= ['v','x','w','r','h','d','a'];
 for (let i=0;i<arr.length;i++){
